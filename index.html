@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Documentos Legales — BrandesBot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'DM Sans',sans-serif;background:#0A1820;color:#D4EDE8;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;}
+    .logo{display:flex;align-items:center;gap:10px;margin-bottom:40px;}
+    .logo-text{font-size:20px;font-weight:700;}
+    .logo-text span{color:#7ECFC0;}
+    h1{font-size:26px;font-weight:700;margin-bottom:10px;letter-spacing:-.5px;text-align:center;}
+    p{font-size:14px;color:#6A8E9C;text-align:center;margin-bottom:36px;}
+    .cards{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;}
+    .card{background:#091520;border:0.5px solid rgba(29,158,117,0.25);border-radius:14px;padding:28px 32px;text-align:center;text-decoration:none;transition:all .2s;max-width:240px;}
+    .card:hover{border-color:rgba(29,158,117,0.5);transform:translateY(-2px);}
+    .card-icon{font-size:32px;margin-bottom:14px;}
+    .card-title{font-size:15px;font-weight:700;color:#D4EDE8;margin-bottom:6px;}
+    .card-desc{font-size:12px;color:#6A8E9C;line-height:1.5;}
+    footer{margin-top:48px;font-size:12px;color:#3A5E6E;}
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <svg width="28" height="28" viewBox="0 0 40 40">
+      <rect x="10" y="10" width="22" height="22" rx="7" fill="#1D9E75"/>
+      <path d="M13 32 L9 38 L20 32 Z" fill="#1D9E75"/>
+      <circle cx="21" cy="19" r="5" fill="#085041"/><circle cx="21" cy="19" r="2" fill="#E1F5EE"/>
+    </svg>
+    <span class="logo-text">Brandes<span>Bot</span></span>
+  </div>
+  <h1>Documentos Legales</h1>
+  <p>BRANDESTBOT S.A.S. — Documentos oficiales de uso y privacidad</p>
+  <div class="cards">
+    <a href="terminos.html" class="card">
+      <div class="card-icon">📋</div>
+      <div class="card-title">Términos y Condiciones</div>
+      <div class="card-desc">Condiciones de uso de la plataforma BrandesBot</div>
+    </a>
+    <a href="privacidad.html" class="card">
+      <div class="card-icon">🔒</div>
+      <div class="card-title">Política de Privacidad</div>
+      <div class="card-desc">Tratamiento de datos personales — Ley 1581 de 2012</div>
+    </a>
+  </div>
+  <footer>© 2026 BRANDESTBOT S.A.S. — Colombia 🇨🇴</footer>
+</body>
+</html>

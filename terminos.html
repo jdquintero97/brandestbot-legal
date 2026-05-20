@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Términos y Condiciones — BrandesBot</title>
+  <meta name="description" content="Términos y Condiciones de uso de BrandesBot S.A.S. — Plataforma de automatización conversacional para WhatsApp."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0A1820;
+      --surface: #0F2030;
+      --card: #091520;
+      --border: rgba(29,158,117,0.18);
+      --accent: #1D9E75;
+      --accent-light: #7ECFC0;
+      --text: #D4EDE8;
+      --text-muted: #6A8E9C;
+      --text-dim: #3A5E6E;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(10,24,32,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 0.5px solid var(--border);
+      padding: 14px 40px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo-text { font-size: 17px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+    .logo-text span { color: var(--accent-light); }
+    .nav-back {
+      font-size: 13px; color: var(--text-muted); text-decoration: none;
+      display: flex; align-items: center; gap: 6px;
+      border: 0.5px solid var(--border); border-radius: 8px; padding: 7px 14px;
+      transition: all .2s;
+    }
+    .nav-back:hover { color: var(--accent-light); border-color: rgba(29,158,117,0.4); }
+
+    /* HERO LEGAL */
+    .legal-hero {
+      background: linear-gradient(180deg, #0A1820 0%, #091A14 100%);
+      padding: 56px 40px 40px;
+      border-bottom: 0.5px solid var(--border);
+    }
+    .legal-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(29,158,117,0.1); border: 0.5px solid rgba(29,158,117,0.3);
+      border-radius: 20px; padding: 4px 14px; margin-bottom: 20px;
+    }
+    .legal-badge span { font-size: 11px; color: var(--accent-light); text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
+    .legal-hero h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 10px; }
+    .legal-hero h1 span { color: var(--accent); }
+    .legal-meta { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 16px; }
+    .meta-item { font-size: 12px; color: var(--text-dim); display: flex; align-items: center; gap: 5px; }
+    .meta-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+
+    /* LAYOUT */
+    .layout {
+      max-width: 900px; margin: 0 auto;
+      display: grid; grid-template-columns: 220px 1fr; gap: 40px;
+      padding: 48px 40px; align-items: start;
+    }
+
+    /* SIDEBAR */
+    .sidebar { position: sticky; top: 80px; }
+    .sidebar-title { font-size: 11px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; font-weight: 600; }
+    .sidebar-link {
+      display: block; font-size: 12.5px; color: var(--text-muted);
+      text-decoration: none; padding: 6px 10px; border-radius: 6px;
+      margin-bottom: 2px; border-left: 2px solid transparent;
+      transition: all .15s;
+    }
+    .sidebar-link:hover { color: var(--accent-light); background: rgba(29,158,117,0.06); border-left-color: var(--accent); }
+    .sidebar-divider { height: 0.5px; background: var(--border); margin: 12px 0; }
+
+    /* CONTENT */
+    .content section { margin-bottom: 48px; scroll-margin-top: 90px; }
+    .section-num {
+      font-size: 11px; font-weight: 700; color: var(--accent);
+      background: rgba(29,158,117,0.1); border-radius: 5px;
+      padding: 2px 8px; display: inline-block; margin-bottom: 10px;
+      font-family: 'DM Mono', monospace; letter-spacing: .5px;
+    }
+    .content h2 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 14px; letter-spacing: -.2px; }
+    .content h3 { font-size: 14px; font-weight: 600; color: #C4DDE5; margin: 18px 0 8px; }
+    .content p { font-size: 14px; color: var(--text-muted); line-height: 1.75; margin-bottom: 12px; }
+    .content ul { padding-left: 0; list-style: none; margin-bottom: 12px; }
+    .content ul li {
+      font-size: 14px; color: var(--text-muted); line-height: 1.65;
+      padding: 5px 0 5px 20px; position: relative; border-bottom: 0.5px solid rgba(29,158,117,0.06);
+    }
+    .content ul li:last-child { border-bottom: none; }
+    .content ul li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 12px; top: 6px; }
+    .content strong { color: #C4DDE5; font-weight: 500; }
+
+    /* CARDS DENTRO DE CONTENIDO */
+    .info-card {
+      background: var(--card); border: 0.5px solid var(--border);
+      border-radius: 12px; padding: 18px 20px; margin: 16px 0;
+    }
+    .info-card.warning { border-color: rgba(232,160,32,0.3); background: rgba(232,160,32,0.04); }
+    .info-card.warning p { color: #B8892A; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .col-card { background: var(--card); border: 0.5px solid var(--border); border-radius: 10px; padding: 16px; }
+    .col-card-title { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 8px; }
+    .col-card ul { margin: 0; }
+    .col-card ul li { font-size: 13px; padding: 3px 0 3px 16px; border-bottom: none; }
+
+    /* CONTACT CARD */
+    .contact-card {
+      background: rgba(29,158,117,0.08); border: 0.5px solid rgba(29,158,117,0.3);
+      border-radius: 14px; padding: 24px; margin-top: 16px;
+    }
+    .contact-card h3 { margin-top: 0; color: var(--text); }
+    .contact-item { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px; font-size: 13px; color: var(--text-muted); }
+    .contact-label { color: var(--text-dim); min-width: 80px; font-size: 12px; }
+
+    /* FOOTER */
+    footer {
+      background: #070F16; border-top: 0.5px solid rgba(29,158,117,0.1);
+      padding: 28px 40px; display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+    }
+    footer p { font-size: 12px; color: var(--text-dim); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { font-size: 12px; color: var(--text-dim); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent-light); }
+
+    @media (max-width: 700px) {
+      nav { padding: 12px 20px; }
+      .legal-hero { padding: 40px 20px 28px; }
+      .layout { grid-template-columns: 1fr; padding: 32px 20px; }
+      .sidebar { display: none; }
+      .two-col { grid-template-columns: 1fr; }
+      footer { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="https://brandestbot.com" class="logo">
+    <svg width="26" height="26" viewBox="0 0 40 40">
+      <path d="M10 22 Q6 18 6 22 Q6 26 10 22" fill="none" stroke="#1D9E75" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M10 22 Q4 16 4 22 Q4 28 10 22" fill="none" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+      <rect x="10" y="10" width="22" height="22" rx="7" fill="#1D9E75"/>
+      <path d="M13 32 L9 38 L20 32 Z" fill="#1D9E75"/>
+      <circle cx="21" cy="19" r="5" fill="#085041"/><circle cx="21" cy="19" r="2" fill="#E1F5EE"/>
+      <line x1="21" y1="10" x2="21" y2="5" stroke="#1D9E75" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="21" cy="4" r="2.5" fill="#1D9E75"/>
+      <circle cx="14" cy="19" r="2.5" fill="#E1F5EE"/><circle cx="28" cy="19" r="2.5" fill="#E1F5EE"/>
+      <path d="M30 22 Q34 18 34 22 Q34 26 30 22" fill="none" stroke="#1D9E75" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <span class="logo-text">Brandes<span>Bot</span></span>
+  </a>
+  <a href="https://brandestbot.com" class="nav-back">← Volver al sitio</a>
+</nav>
+
+<div class="legal-hero">
+  <div style="max-width:900px;margin:0 auto;">
+    <div class="legal-badge"><span>Documento legal</span></div>
+    <h1>Términos y Condiciones de Uso<br><span>BrandesBot S.A.S.</span></h1>
+    <div class="legal-meta">
+      <div class="meta-item"><div class="meta-dot"></div> Versión 1.0</div>
+      <div class="meta-item"><div class="meta-dot"></div> Vigente desde 10/05/2026</div>
+      <div class="meta-item"><div class="meta-dot"></div> Ley aplicable: República de Colombia</div>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Contenido</div>
+    <a href="#definiciones" class="sidebar-link">1. Definiciones</a>
+    <a href="#alcance" class="sidebar-link">2. Alcance del servicio</a>
+    <a href="#obligaciones" class="sidebar-link">3. Obligaciones del cliente</a>
+    <a href="#meta" class="sidebar-link">4. Políticas de Meta</a>
+    <a href="#infraestructura" class="sidebar-link">5. Infraestructura y número</a>
+    <a href="#propiedad" class="sidebar-link">6. Propiedad intelectual</a>
+    <a href="#privacidad" class="sidebar-link">7. Privacidad y datos</a>
+    <a href="#sla" class="sidebar-link">8. Disponibilidad y SLA</a>
+    <a href="#pagos" class="sidebar-link">9. Pagos y facturación</a>
+    <a href="#responsabilidad" class="sidebar-link">10. Limitación de responsabilidad</a>
+    <a href="#modificaciones" class="sidebar-link">11. Modificaciones</a>
+    <a href="#jurisdiccion" class="sidebar-link">12. Jurisdicción</a>
+    <a href="#contacto-legal" class="sidebar-link">13. Contacto</a>
+    <div class="sidebar-divider"></div>
+    <a href="privacidad.html" class="sidebar-link" style="color:var(--accent-light);">→ Política de privacidad</a>
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <p>Los presentes Términos y Condiciones (en adelante "T&C") regulan la relación entre <strong>BRANDESTBOT S.A.S.</strong> y cualquier persona natural o jurídica que utilice sus servicios. Al contratar o usar el servicio, el cliente acepta íntegramente estos T&C.</p>
+
+    <section id="definiciones">
+      <div class="section-num">01 — DEFINICIONES</div>
+      <h2>Definiciones</h2>
+      <div class="info-card">
+        <ul>
+          <li><strong>Servicio:</strong> plataforma operada por BRANDESTBOT que permite automatizar la comunicación de un negocio a través de WhatsApp Business mediante bots configurables.</li>
+          <li><strong>Cliente:</strong> persona natural o jurídica que contrata el servicio.</li>
+          <li><strong>Bot:</strong> instancia de software configurada para responder mensajes de WhatsApp por cuenta del Cliente.</li>
+          <li><strong>Usuario final / Consumidor:</strong> persona que interactúa con el Bot del Cliente.</li>
+          <li><strong>Conversación:</strong> intercambio de mensajes con un Usuario final, conforme a la definición de Meta Platforms Inc.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="alcance">
+      <div class="section-num">02 — ALCANCE</div>
+      <h2>Alcance del servicio</h2>
+      <div class="two-col">
+        <div class="col-card">
+          <div class="col-card-title">✓ BRANDESTBOT provee</div>
+          <ul>
+            <li>Configuración inicial del Bot</li>
+            <li>Acceso a la plataforma operativa</li>
+            <li>Mantenimiento, monitoreo y soporte</li>
+            <li>Reportes mensuales de desempeño</li>
+            <li>Actualizaciones de seguridad y funcionalidad</li>
+          </ul>
+        </div>
+        <div class="col-card" style="border-color:rgba(232,160,32,0.2);">
+          <div class="col-card-title" style="color:#B8892A;">✗ BRANDESTBOT NO provee</div>
+          <ul>
+            <li>Garantía de resultados comerciales</li>
+            <li>Atención humana 24/7 a usuarios finales</li>
+            <li>Hardware o equipos físicos</li>
+            <li>Capacitación más allá del onboarding inicial</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="obligaciones">
+      <div class="section-num">03 — OBLIGACIONES</div>
+      <h2>Obligaciones del cliente</h2>
+      <p>El Cliente se obliga a proveer información veraz y completa para la configuración del Bot, y a pagar los valores acordados en los plazos establecidos.</p>
+      <h3>El Cliente NO puede utilizar el servicio para:</h3>
+      <ul>
+        <li>Envío masivo de mensajes no solicitados (spam)</li>
+        <li>Comunicaciones ilegales, fraudulentas o engañosas</li>
+        <li>Productos o servicios prohibidos por la ley colombiana o por las políticas de Meta</li>
+        <li>Estafas, esquemas piramidales, juego ilegal, contenido sexual, sustancias controladas, armas</li>
+        <li>Acoso, discriminación o difusión de discurso de odio</li>
+      </ul>
+      <p>El Cliente debe contar con las autorizaciones de los Usuarios finales para el tratamiento de sus datos, mantener actualizada la información de contacto y pago, y no intentar acceder al código fuente, ingeniería inversa ni descompilación del software.</p>
+      <p>Está prohibido revender, sublicenciar ni transferir el servicio a terceros sin autorización escrita.</p>
+    </section>
+
+    <section id="meta">
+      <div class="section-num">04 — META PLATFORMS</div>
+      <h2>Políticas de Meta Platforms</h2>
+      <p>El servicio opera sobre la API de WhatsApp Business de Meta Platforms Inc. El Cliente reconoce que está sujeto a las políticas de uso de WhatsApp, incluyendo:</p>
+      <ul>
+        <li>Política Comercial de WhatsApp</li>
+        <li>Política de Mensajería de WhatsApp Business</li>
+        <li>Términos de Servicio de Meta</li>
+      </ul>
+      <div class="info-card warning">
+        <p>El incumplimiento de estas políticas puede resultar en el bloqueo de la cuenta de WhatsApp Business asociada al Cliente, sin que ello genere responsabilidad para BRANDESTBOT.</p>
+      </div>
+    </section>
+
+    <section id="infraestructura">
+      <div class="section-num">05 — INFRAESTRUCTURA</div>
+      <h2>Infraestructura y número de WhatsApp</h2>
+      <p>La cuenta de WhatsApp Business Account (WABA) que opera el Bot está registrada bajo el Meta Business Manager de BRANDESTBOT.</p>
+      <h3>El número de teléfono asociado puede ser:</h3>
+      <ul>
+        <li>Provisto por BRANDESTBOT (incluido en algunos planes)</li>
+        <li>Provisto por el Cliente (transferencia desde otra plataforma o número nuevo)</li>
+      </ul>
+      <h3>En caso de terminación del contrato:</h3>
+      <ul>
+        <li>Si el número fue provisto por BRANDESTBOT, queda en su propiedad</li>
+        <li>Si el número fue provisto por el Cliente, BRANDESTBOT realizará el proceso de desvinculación dentro de los 30 días siguientes a la terminación, sujeto al pago de los valores pendientes</li>
+      </ul>
+    </section>
+
+    <section id="propiedad">
+      <div class="section-num">06 — PROPIEDAD INTELECTUAL</div>
+      <h2>Propiedad intelectual</h2>
+      <p>Todo el software, código fuente, arquitectura, marca, dominio, plantillas, prompts y diseño de BRANDESTBOT son propiedad exclusiva de <strong>BRANDESTBOT S.A.S.</strong></p>
+      <p>El Cliente recibe una licencia de uso limitada, no exclusiva, no transferible, durante la vigencia del contrato.</p>
+      <p>Los flujos conversacionales personalizados creados para el Cliente son de uso exclusivo del Cliente, pero la arquitectura subyacente que los ejecuta sigue siendo de BRANDESTBOT.</p>
+    </section>
+
+    <section id="privacidad">
+      <div class="section-num">07 — PRIVACIDAD</div>
+      <h2>Privacidad y datos</h2>
+      <p>El tratamiento de datos personales se rige por la <a href="privacidad.html" style="color:var(--accent-light);">Política de Tratamiento de Datos de BRANDESTBOT</a>, que hace parte integral de estos T&C.</p>
+    </section>
+
+    <section id="sla">
+      <div class="section-num">08 — DISPONIBILIDAD</div>
+      <h2>Disponibilidad y SLA</h2>
+      <div class="info-card">
+        <p>BRANDESTBOT garantiza un <strong>99% de disponibilidad mensual</strong>. Las condiciones de SLA y compensaciones se detallan en el contrato de servicio.</p>
+        <p style="margin-bottom:0;">BRANDESTBOT podrá realizar mantenimientos programados con previo aviso de <strong>48 horas</strong>.</p>
+      </div>
+    </section>
+
+    <section id="pagos">
+      <div class="section-num">09 — PAGOS</div>
+      <h2>Pagos y facturación</h2>
+      <ul>
+        <li>Los precios están expresados en pesos colombianos (COP) más IVA cuando aplique</li>
+        <li>Las facturas se emiten mensualmente y deben pagarse dentro de los primeros <strong>5 días del mes</strong></li>
+        <li>El no pago genera intereses de mora a la tasa máxima legal y faculta a BRANDESTBOT a suspender el servicio</li>
+        <li>BRANDESTBOT puede modificar los precios con <strong>30 días de anticipación</strong>, comunicado por correo electrónico</li>
+      </ul>
+    </section>
+
+    <section id="responsabilidad">
+      <div class="section-num">10 — RESPONSABILIDAD</div>
+      <h2>Limitación de responsabilidad</h2>
+      <h3>BRANDESTBOT no es responsable por:</h3>
+      <ul>
+        <li>Resultados comerciales del Cliente</li>
+        <li>Caídas atribuibles a Meta, Anthropic, Google u otros proveedores externos</li>
+        <li>Daños indirectos, lucro cesante, daños consecuenciales</li>
+        <li>Decisiones tomadas por el Cliente o sus usuarios basadas en interacciones del Bot</li>
+      </ul>
+      <div class="info-card">
+        <p>La responsabilidad máxima de BRANDESTBOT se limita al <strong>valor pagado por el Cliente en los 3 meses anteriores al evento</strong>.</p>
+      </div>
+    </section>
+
+    <section id="modificaciones">
+      <div class="section-num">11 — MODIFICACIONES</div>
+      <h2>Modificaciones a los T&C</h2>
+      <p>BRANDESTBOT puede modificar estos T&C, comunicando los cambios con <strong>15 días calendario de anticipación</strong>. La continuación del uso del servicio implica aceptación de las modificaciones.</p>
+    </section>
+
+    <section id="jurisdiccion">
+      <div class="section-num">12 — JURISDICCIÓN</div>
+      <h2>Jurisdicción y ley aplicable</h2>
+      <p>Estos T&C se rigen por las leyes de la <strong>República de Colombia</strong>. Cualquier controversia se resolverá conforme a la cláusula de resolución de controversias del contrato de servicio.</p>
+    </section>
+
+    <section id="contacto-legal">
+      <div class="section-num">13 — CONTACTO</div>
+      <h2>Contacto</h2>
+      <div class="contact-card">
+        <h3>BRANDESTBOT S.A.S.</h3>
+        <div style="margin-top:14px;">
+          <div class="contact-item"><span class="contact-label">Correo</span><span>contacto@brandestbot.com</span></div>
+          <div class="contact-item"><span class="contact-label">Teléfono</span><span>+57 313 747 3932</span></div>
+          <div class="contact-item"><span class="contact-label">Web</span><a href="https://brandestbot.com" style="color:var(--accent-light);">www.brandestbot.com</a></div>
+          <div class="contact-item"><span class="contact-label">País</span><span>Colombia 🇨🇴</span></div>
+        </div>
+      </div>
+      <p style="margin-top:16px;font-size:13px;">Al firmar el contrato de servicio o utilizar la plataforma, el Cliente declara haber leído y aceptado estos Términos y Condiciones.</p>
+    </section>
+  </main>
+
+</div>
+
+<footer>
+  <p>© 2026 BRANDESTBOT S.A.S. — Todos los derechos reservados. Colombia 🇨🇴</p>
+  <div class="footer-links">
+    <a href="terminos.html">Términos y condiciones</a>
+    <a href="privacidad.html">Política de privacidad</a>
+    <a href="https://brandestbot.com">brandestbot.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
